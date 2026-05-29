@@ -1,0 +1,278 @@
+body {
+    background: linear-gradient(to right, #8D6E63, #A1887F, #D7CCC8);
+}
+
+.container {
+    display: grid;
+    grid-template-columns:  repeat(3, 1fr);
+    width: 55%;
+    height: auto;
+    margin: 0 auto;
+    place-items: center;
+    box-shadow: 10px 10px 15px gray;
+    min-width: 250px;
+    row-gap: 0px;
+
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+
+}
+
+.title {
+    border: 4px solid #6E5034;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 1%;
+    margin-left: 4%;
+    margin-right: 4%;
+    background-color: #d7be95;
+    color: #37353E;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.source {
+    text-align: center;
+    font-style: italic;
+}
+
+.about-anita {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 85%;
+    margin: 20px auto;
+}
+
+.anita-profile {
+    flex: 1;
+    text-align: center;
+}
+
+.aninta {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+}
+
+.figure-2 {
+    text-align: center;
+    font-style: italic;
+}
+
+.anita-text {
+    flex: 2;
+}
+
+.desc {
+    text-align: justify;
+    font-size: 20px;
+    line-height: 1.5;
+    border: 2px solid #825B32;
+    padding: 5%;
+    border-radius: 10px;
+    background-color: #A8BBA3;
+
+}
+
+.vid-anita {
+    font-size: 25px;
+    font-weight: bold;
+    border: 2px ridge #57595B;
+    padding: 14px;
+    margin-left: 7%;
+    margin-right: 7%;
+    text-align: center;
+    background-color: #D3DAD9;
+    border-radius: 10px;
+
+}
+
+.video {
+    display: flex;
+    place-items: center;
+    margin: 0 auto;
+    max-width: 60%;
+    height: auto;
+    box-shadow: 10px 10px 15px gray;
+    min-width: 400px;
+    
+}
+@media screen and (max-width: 900px) {
+    .container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        width: 85%;
+        margin: 0 auto;
+        place-items: center;
+        box-shadow: 10px 10px 15px gray;
+    }
+
+    .title {
+        border: 3px solid #6E5034;
+        text-align: center;
+        padding: 14px;
+        border-radius: 10px;
+        margin-bottom: 1%;
+        margin-left: 4%;
+        margin-right: 4%;
+        background-color: #A18D6D;
+        color: #37353E;
+        font-size: 25px;
+        font-weight: bold;
+    }
+
+    .about-anita {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 15px;
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .desc {
+        text-align: justify;
+        font-size: 18px;
+        line-height: 1.4;
+        border: 2px solid #825B32;
+        padding: 4%;
+        border-radius: 10px;
+        background-color: #A8BBA3;
+    }
+
+    .vid-anita {
+        font-size: 22px;
+        font-weight: bold;
+        border: 2px ridge #57595B;
+        padding: 13px;
+        margin-left: 7%;
+        margin-right: 7%;
+        text-align: center;
+        background-color: #D3DAD9;
+        border-radius: 10px;
+    }
+
+    .video {
+        display: flex;
+        place-items: center;
+        margin: 0 auto;
+        max-width: 85%;
+        height: auto;
+        box-shadow: 10px 10px 15px gray;
+        min-width: 350px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .title {
+        border: 2px solid #6E5034;
+        text-align: center;
+        padding: 12px;
+        border-radius: 10px;
+        margin-bottom: 1%;
+        margin-left: 4%;
+        margin-right: 4%;
+        background-color: #A18D6D;
+        color: #37353E;
+        font-size: 20px;
+    }
+    .about-anita {
+        flex-direction: column;
+        width: 95%;
+        gap: 10px;
+    }
+    .desc {
+        text-align: justify;
+        font-size: 15px;
+        line-height: 1.2;
+        border: 2px solid black;
+        padding: 2%;
+        border-radius: 10px;
+        background-color: #A8BBA3;
+    }
+
+    .vid-anita {
+        font-size: 20px;
+        font-weight: bold;
+        border: 2px ridge #57595B;
+        padding: 12px;
+        margin-left: 7%;
+        margin-right: 7%;
+        text-align: center;
+        background-color: #D3DAD9;
+        border-radius: 10px;
+    }
+
+}
+
+@media screen and (max-width: 400px) {
+    .container {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 95%;
+        margin: 0 auto;
+        place-items: center;
+        box-shadow: 10px 10px 15px gray;
+        min-width: 200px; 
+    }
+
+    .title {
+        border: 2px solid #6E5034;
+        text-align: center;
+        padding: 10px;
+        border-radius: 10px;
+        margin-bottom: 2%;
+        margin-left: 2%;
+        margin-right: 2%;
+        background-color: #A18D6D;
+        color: #37353E;
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .about-anita {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+        margin: 10px auto;
+    }
+
+    .desc {
+        text-align: justify;
+        font-size: 14px;
+        line-height: 1.2;
+        border: 2px solid black;
+        padding: 3%;
+        border-radius: 10px;
+        background-color: #A8BBA3;
+    }
+
+    .vid-anita {
+        font-size: 16px;
+        font-weight: bold;
+        border: 2px ridge #57595B;
+        padding: 10px;
+        margin-left: 4%;
+        margin-right: 4%;
+        text-align: center;
+        background-color: #D3DAD9;
+        border-radius: 10px;
+    }
+
+    .video {
+        display: flex;
+        place-items: center;
+        margin: 0 auto;
+        max-width: 95%;
+        height: auto;
+        box-shadow: 10px 10px 15px gray;
+        min-width: 250px; 
+    }
+}
